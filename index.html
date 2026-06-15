@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GreenMind AI - Carbon Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌍 GreenMind AI</h1>
+    <p>Advanced Carbon Footprint Intelligence System</p>
+
+    <div class="card">
+      <input type="number" id="km" placeholder="Daily Travel (km)">
+      <input type="number" id="electricity" placeholder="Electricity Usage (units)">
+      <input type="number" id="food" placeholder="Food Impact (1-10)">
+
+      <button onclick="analyze()">Analyze Footprint</button>
+
+      <div class="output">
+        <h2 id="score"></h2>
+        <p id="level"></p>
+        <p id="advice"></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
